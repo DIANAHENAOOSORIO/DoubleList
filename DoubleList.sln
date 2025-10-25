@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoubleList", "DoubleList\DoubleList.csproj", "{D71ECB85-570C-40B2-AC2D-051944D546DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoubleList.IU.Console", "DoubleList.IU.Console\DoubleList.IU.Console.csproj", "{30F54029-778F-403B-9CB8-5EFA1F4C1D3C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D71ECB85-570C-40B2-AC2D-051944D546DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D71ECB85-570C-40B2-AC2D-051944D546DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D71ECB85-570C-40B2-AC2D-051944D546DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D71ECB85-570C-40B2-AC2D-051944D546DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30F54029-778F-403B-9CB8-5EFA1F4C1D3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30F54029-778F-403B-9CB8-5EFA1F4C1D3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30F54029-778F-403B-9CB8-5EFA1F4C1D3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30F54029-778F-403B-9CB8-5EFA1F4C1D3C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A69F2DEA-37A9-4536-BD1C-D11DDAA730EC}
+	EndGlobalSection
+EndGlobal
